@@ -47,10 +47,10 @@ Her gün kullandığınız nesneler.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [Düğümler](labs/nodes/README.md) _(EN)_ | 30 dk | kubernetes |
-| [Pod'lar](labs/pods/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Service'ler](labs/services/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Deployment'lar](labs/deployments/README.md) _(EN)_ | 45 dk | kubernetes |
+| [Düğümler](labs/nodes/README.tr.md) | 30 dk | kubernetes |
+| [Pod'lar](labs/pods/README.tr.md) | 45 dk | kubernetes |
+| [Service'ler](labs/services/README.tr.md) | 45 dk | kubernetes |
+| [Deployment'lar](labs/deployments/README.tr.md) | 45 dk | kubernetes |
 
 ## Uygulama Modelleme
 
@@ -58,10 +58,10 @@ Yapılandırma, gizli bilgiler ve depolama.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [ConfigMap'ler](labs/configmaps/README.md) _(EN)_ | 40 dk | kubernetes |
-| [Secret'lar](labs/secrets/README.md) _(EN)_ | 40 dk | kubernetes |
-| [PersistentVolume'lar](labs/persistentvolumes/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Namespace'ler](labs/namespaces/README.md) _(EN)_ | 35 dk | kubernetes |
+| [ConfigMap'ler](labs/configmaps/README.tr.md) | 40 dk | kubernetes |
+| [Secret'lar](labs/secrets/README.tr.md) | 40 dk | kubernetes |
+| [PersistentVolume'lar](labs/persistentvolumes/README.tr.md) | 45 dk | kubernetes |
+| [Namespace'ler](labs/namespaces/README.tr.md) | 35 dk | kubernetes |
 
 ## İleri Uygulama Modelleme
 
@@ -69,11 +69,11 @@ Erişim denetimi ve Deployment dışındaki iş yükü tipleri.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [Rol Tabanlı Erişim Denetimi (RBAC)](labs/rbac/README.md) _(EN)_ | 50 dk | kubernetes |
-| [DaemonSet'ler](labs/daemonsets/README.md) _(EN)_ | 35 dk | kubernetes |
-| [Ingress](labs/ingress/README.md) _(EN)_ | 50 dk | kubernetes |
-| [Job ve CronJob'lar](labs/jobs/README.md) _(EN)_ | 40 dk | kubernetes |
-| [StatefulSet'ler](labs/statefulsets/README.md) _(EN)_ | 50 dk | kubernetes |
+| [Rol Tabanlı Erişim Denetimi (RBAC)](labs/rbac/README.tr.md) | 50 dk | kubernetes |
+| [DaemonSet'ler](labs/daemonsets/README.tr.md) | 35 dk | kubernetes |
+| [Ingress](labs/ingress/README.tr.md) | 50 dk | kubernetes |
+| [Job ve CronJob'lar](labs/jobs/README.tr.md) | 40 dk | kubernetes |
+| [StatefulSet'ler](labs/statefulsets/README.tr.md) | 50 dk | kubernetes |
 
 ## Kubernetes'i İşletmek
 
@@ -81,9 +81,9 @@ Bir kümeyi gerçek trafiğe hazırlamak.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [Üretime Hazırlık](labs/productionizing/README.md) _(EN)_ | 50 dk | kubernetes |
-| [İzleme](labs/monitoring/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Loglama](labs/logging/README.md) _(EN)_ | 45 dk | kubernetes |
+| [Üretime Hazırlık](labs/productionizing/README.tr.md) | 50 dk | kubernetes |
+| [İzleme](labs/monitoring/README.tr.md) | 45 dk | kubernetes |
+| [Loglama](labs/logging/README.tr.md) | 45 dk | kubernetes |
 
 ## CI/CD
 
@@ -91,12 +91,12 @@ Bir kümeyi gerçek trafiğe hazırlamak.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [İmaj Optimizasyonu](labs/docker/README.md) _(EN)_ | 40 dk | kubernetes |
-| [BuildKit](labs/buildkit/README.md) _(EN)_ | 40 dk | kubernetes |
-| [Helm](labs/helm/README.md) _(EN)_ | 50 dk | kubernetes |
-| [Rollout'lar](labs/rollouts/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Jenkins](labs/jenkins/README.md) _(EN)_ | 55 dk | kubernetes |
-| [ArgoCD](labs/argo/README.md) _(EN)_ | 55 dk | kubernetes |
+| [İmaj Optimizasyonu](labs/docker/README.tr.md) | 40 dk | kubernetes |
+| [BuildKit](labs/buildkit/README.tr.md) | 40 dk | kubernetes |
+| [Helm](labs/helm/README.tr.md) | 50 dk | kubernetes |
+| [Rollout'lar](labs/rollouts/README.tr.md) | 45 dk | kubernetes |
+| [Jenkins](labs/jenkins/README.tr.md) | 55 dk | kubernetes |
+| [ArgoCD](labs/argo/README.tr.md) | 55 dk | kubernetes |
 
 ## İleri Kubernetes
 
@@ -104,9 +104,9 @@ Ağ politikası, admission control ve operator'lar.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [NetworkPolicy](labs/networkpolicy/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Admission Control](labs/admission/README.md) _(EN)_ | 55 dk | kubernetes |
-| [Operator'lar](labs/operators/README.md) _(EN)_ | 55 dk | kubernetes |
+| [NetworkPolicy](labs/networkpolicy/README.tr.md) | 45 dk | kubernetes |
+| [Admission Control](labs/admission/README.tr.md) | 55 dk | kubernetes |
+| [Operator'lar](labs/operators/README.tr.md) | 55 dk | kubernetes |
 
 ## Üretim Operasyonları
 
@@ -114,9 +114,9 @@ Küme topolojisi, zamanlama ve gerçekten kullandığınız araçlar.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [Kümeler](labs/clusters/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Affinity](labs/affinity/README.md) _(EN)_ | 45 dk | kubernetes |
-| [Araçlar](labs/tools/README.md) _(EN)_ | 40 dk | kubernetes |
+| [Kümeler](labs/clusters/README.tr.md) | 45 dk | kubernetes |
+| [Affinity](labs/affinity/README.tr.md) | 45 dk | kubernetes |
+| [Araçlar](labs/tools/README.tr.md) | 40 dk | kubernetes |
 
 ## Gerçek Kubernetes
 
@@ -124,9 +124,9 @@ Bozuk kümeler ve sebebini nasıl çözersiniz.
 
 | Lab | Süre | Gerekir |
 |---|---|---|
-| [Sorun Giderme](labs/troubleshooting/README.md) _(EN)_ | 60 dk | kubernetes |
-| [Sorun Giderme 2](labs/troubleshooting-2/README.md) _(EN)_ | 60 dk | kubernetes |
-| [Sorun Giderme 3](labs/troubleshooting-3/README.md) _(EN)_ | 60 dk | kubernetes |
+| [Sorun Giderme](labs/troubleshooting/README.tr.md) | 60 dk | kubernetes |
+| [Sorun Giderme 2](labs/troubleshooting-2/README.tr.md) | 60 dk | kubernetes |
+| [Sorun Giderme 3](labs/troubleshooting-3/README.tr.md) | 60 dk | kubernetes |
 
 <!-- labs:end -->
 

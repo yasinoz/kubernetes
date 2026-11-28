@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-10-23",
+  "generated": "2026-11-28",
   "track": {
     "slug": "kubernetes",
     "titles": {
@@ -23,7 +23,8 @@
     "en": "setup/README.md"
   },
   "languages": [
-    "en"
+    "en",
+    "tr"
   ],
   "sections": [
     {
@@ -56,10 +57,16 @@
               "readme": "labs/nodes/README.md",
               "hints": "labs/nodes/hints.md",
               "solution": "labs/nodes/solution.md"
+            },
+            "tr": {
+              "readme": "labs/nodes/README.tr.md",
+              "hints": "labs/nodes/hints.tr.md",
+              "solution": "labs/nodes/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -80,10 +87,16 @@
               "readme": "labs/pods/README.md",
               "hints": "labs/pods/hints.md",
               "solution": "labs/pods/solution.md"
+            },
+            "tr": {
+              "readme": "labs/pods/README.tr.md",
+              "hints": "labs/pods/hints.tr.md",
+              "solution": "labs/pods/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -104,10 +117,16 @@
               "readme": "labs/services/README.md",
               "hints": "labs/services/hints.md",
               "solution": "labs/services/solution.md"
+            },
+            "tr": {
+              "readme": "labs/services/README.tr.md",
+              "hints": "labs/services/hints.tr.md",
+              "solution": "labs/services/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -128,10 +147,16 @@
               "readme": "labs/deployments/README.md",
               "hints": "labs/deployments/hints.md",
               "solution": "labs/deployments/solution.md"
+            },
+            "tr": {
+              "readme": "labs/deployments/README.tr.md",
+              "hints": "labs/deployments/hints.tr.md",
+              "solution": "labs/deployments/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -166,10 +191,16 @@
               "readme": "labs/configmaps/README.md",
               "hints": "labs/configmaps/hints.md",
               "solution": "labs/configmaps/solution.md"
+            },
+            "tr": {
+              "readme": "labs/configmaps/README.tr.md",
+              "hints": "labs/configmaps/hints.tr.md",
+              "solution": "labs/configmaps/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -190,10 +221,16 @@
               "readme": "labs/secrets/README.md",
               "hints": "labs/secrets/hints.md",
               "solution": "labs/secrets/solution.md"
+            },
+            "tr": {
+              "readme": "labs/secrets/README.tr.md",
+              "hints": "labs/secrets/hints.tr.md",
+              "solution": "labs/secrets/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -214,10 +251,16 @@
               "readme": "labs/persistentvolumes/README.md",
               "hints": "labs/persistentvolumes/hints.md",
               "solution": "labs/persistentvolumes/solution.md"
+            },
+            "tr": {
+              "readme": "labs/persistentvolumes/README.tr.md",
+              "hints": "labs/persistentvolumes/hints.tr.md",
+              "solution": "labs/persistentvolumes/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -238,10 +281,16 @@
               "readme": "labs/namespaces/README.md",
               "hints": "labs/namespaces/hints.md",
               "solution": "labs/namespaces/solution.md"
+            },
+            "tr": {
+              "readme": "labs/namespaces/README.tr.md",
+              "hints": "labs/namespaces/hints.tr.md",
+              "solution": "labs/namespaces/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -276,10 +325,16 @@
               "readme": "labs/rbac/README.md",
               "hints": "labs/rbac/hints.md",
               "solution": "labs/rbac/solution.md"
+            },
+            "tr": {
+              "readme": "labs/rbac/README.tr.md",
+              "hints": "labs/rbac/hints.tr.md",
+              "solution": "labs/rbac/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -300,10 +355,16 @@
               "readme": "labs/daemonsets/README.md",
               "hints": "labs/daemonsets/hints.md",
               "solution": "labs/daemonsets/solution.md"
+            },
+            "tr": {
+              "readme": "labs/daemonsets/README.tr.md",
+              "hints": "labs/daemonsets/hints.tr.md",
+              "solution": "labs/daemonsets/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -324,10 +385,16 @@
               "readme": "labs/ingress/README.md",
               "hints": "labs/ingress/hints.md",
               "solution": "labs/ingress/solution.md"
+            },
+            "tr": {
+              "readme": "labs/ingress/README.tr.md",
+              "hints": "labs/ingress/hints.tr.md",
+              "solution": "labs/ingress/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -348,10 +415,16 @@
               "readme": "labs/jobs/README.md",
               "hints": "labs/jobs/hints.md",
               "solution": "labs/jobs/solution.md"
+            },
+            "tr": {
+              "readme": "labs/jobs/README.tr.md",
+              "hints": "labs/jobs/hints.tr.md",
+              "solution": "labs/jobs/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -372,10 +445,16 @@
               "readme": "labs/statefulsets/README.md",
               "hints": "labs/statefulsets/hints.md",
               "solution": "labs/statefulsets/solution.md"
+            },
+            "tr": {
+              "readme": "labs/statefulsets/README.tr.md",
+              "hints": "labs/statefulsets/hints.tr.md",
+              "solution": "labs/statefulsets/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -410,10 +489,16 @@
               "readme": "labs/productionizing/README.md",
               "hints": "labs/productionizing/hints.md",
               "solution": "labs/productionizing/solution.md"
+            },
+            "tr": {
+              "readme": "labs/productionizing/README.tr.md",
+              "hints": "labs/productionizing/hints.tr.md",
+              "solution": "labs/productionizing/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -434,10 +519,16 @@
               "readme": "labs/monitoring/README.md",
               "hints": "labs/monitoring/hints.md",
               "solution": "labs/monitoring/solution.md"
+            },
+            "tr": {
+              "readme": "labs/monitoring/README.tr.md",
+              "hints": "labs/monitoring/hints.tr.md",
+              "solution": "labs/monitoring/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -458,10 +549,16 @@
               "readme": "labs/logging/README.md",
               "hints": "labs/logging/hints.md",
               "solution": "labs/logging/solution.md"
+            },
+            "tr": {
+              "readme": "labs/logging/README.tr.md",
+              "hints": "labs/logging/hints.tr.md",
+              "solution": "labs/logging/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -496,10 +593,16 @@
               "readme": "labs/docker/README.md",
               "hints": "labs/docker/hints.md",
               "solution": "labs/docker/solution.md"
+            },
+            "tr": {
+              "readme": "labs/docker/README.tr.md",
+              "hints": "labs/docker/hints.tr.md",
+              "solution": "labs/docker/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -520,10 +623,16 @@
               "readme": "labs/buildkit/README.md",
               "hints": "labs/buildkit/hints.md",
               "solution": "labs/buildkit/solution.md"
+            },
+            "tr": {
+              "readme": "labs/buildkit/README.tr.md",
+              "hints": "labs/buildkit/hints.tr.md",
+              "solution": "labs/buildkit/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -544,10 +653,16 @@
               "readme": "labs/helm/README.md",
               "hints": "labs/helm/hints.md",
               "solution": "labs/helm/solution.md"
+            },
+            "tr": {
+              "readme": "labs/helm/README.tr.md",
+              "hints": "labs/helm/hints.tr.md",
+              "solution": "labs/helm/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -568,10 +683,16 @@
               "readme": "labs/rollouts/README.md",
               "hints": "labs/rollouts/hints.md",
               "solution": "labs/rollouts/solution.md"
+            },
+            "tr": {
+              "readme": "labs/rollouts/README.tr.md",
+              "hints": "labs/rollouts/hints.tr.md",
+              "solution": "labs/rollouts/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -592,10 +713,16 @@
               "readme": "labs/jenkins/README.md",
               "hints": "labs/jenkins/hints.md",
               "solution": "labs/jenkins/solution.md"
+            },
+            "tr": {
+              "readme": "labs/jenkins/README.tr.md",
+              "hints": "labs/jenkins/hints.tr.md",
+              "solution": "labs/jenkins/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -616,10 +743,16 @@
               "readme": "labs/argo/README.md",
               "hints": "labs/argo/hints.md",
               "solution": "labs/argo/solution.md"
+            },
+            "tr": {
+              "readme": "labs/argo/README.tr.md",
+              "hints": "labs/argo/hints.tr.md",
+              "solution": "labs/argo/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -654,10 +787,16 @@
               "readme": "labs/networkpolicy/README.md",
               "hints": "labs/networkpolicy/hints.md",
               "solution": "labs/networkpolicy/solution.md"
+            },
+            "tr": {
+              "readme": "labs/networkpolicy/README.tr.md",
+              "hints": "labs/networkpolicy/hints.tr.md",
+              "solution": "labs/networkpolicy/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -678,10 +817,16 @@
               "readme": "labs/admission/README.md",
               "hints": "labs/admission/hints.md",
               "solution": "labs/admission/solution.md"
+            },
+            "tr": {
+              "readme": "labs/admission/README.tr.md",
+              "hints": "labs/admission/hints.tr.md",
+              "solution": "labs/admission/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -702,10 +847,16 @@
               "readme": "labs/operators/README.md",
               "hints": "labs/operators/hints.md",
               "solution": "labs/operators/solution.md"
+            },
+            "tr": {
+              "readme": "labs/operators/README.tr.md",
+              "hints": "labs/operators/hints.tr.md",
+              "solution": "labs/operators/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -740,10 +891,16 @@
               "readme": "labs/clusters/README.md",
               "hints": "labs/clusters/hints.md",
               "solution": "labs/clusters/solution.md"
+            },
+            "tr": {
+              "readme": "labs/clusters/README.tr.md",
+              "hints": "labs/clusters/hints.tr.md",
+              "solution": "labs/clusters/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -764,10 +921,16 @@
               "readme": "labs/affinity/README.md",
               "hints": "labs/affinity/hints.md",
               "solution": "labs/affinity/solution.md"
+            },
+            "tr": {
+              "readme": "labs/affinity/README.tr.md",
+              "hints": "labs/affinity/hints.tr.md",
+              "solution": "labs/affinity/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -786,10 +949,14 @@
           "docs": {
             "en": {
               "readme": "labs/tools/README.md"
+            },
+            "tr": {
+              "readme": "labs/tools/README.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -824,10 +991,16 @@
               "readme": "labs/troubleshooting/README.md",
               "hints": "labs/troubleshooting/hints.md",
               "solution": "labs/troubleshooting/solution.md"
+            },
+            "tr": {
+              "readme": "labs/troubleshooting/README.tr.md",
+              "hints": "labs/troubleshooting/hints.tr.md",
+              "solution": "labs/troubleshooting/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -848,10 +1021,16 @@
               "readme": "labs/troubleshooting-2/README.md",
               "hints": "labs/troubleshooting-2/hints.md",
               "solution": "labs/troubleshooting-2/solution.md"
+            },
+            "tr": {
+              "readme": "labs/troubleshooting-2/README.tr.md",
+              "hints": "labs/troubleshooting-2/hints.tr.md",
+              "solution": "labs/troubleshooting-2/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         },
         {
@@ -872,10 +1051,16 @@
               "readme": "labs/troubleshooting-3/README.md",
               "hints": "labs/troubleshooting-3/hints.md",
               "solution": "labs/troubleshooting-3/solution.md"
+            },
+            "tr": {
+              "readme": "labs/troubleshooting-3/README.tr.md",
+              "hints": "labs/troubleshooting-3/hints.tr.md",
+              "solution": "labs/troubleshooting-3/solution.tr.md"
             }
           },
           "langs": [
-            "en"
+            "en",
+            "tr"
           ]
         }
       ]
@@ -884,7 +1069,7 @@
   "stats": {
     "total": 31,
     "en": 31,
-    "tr": 0,
+    "tr": 31,
     "by_status": {
       "updated": 23,
       "needs-review": 8
