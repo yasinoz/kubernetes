@@ -18,7 +18,7 @@ laboratuvarları.
 
 İlk lab'a başlamadan **önce** şunları yapın:
 
-1. **[Ortamınızı kurun](setup/README.md)** — Docker, Git ve bir terminal.
+1. **[Ortamınızı kurun](setup/README.md)** - Docker, Git ve bir terminal.
 2. **Lab dosyalarını indirin:**
 
    ```
@@ -134,13 +134,13 @@ Bozuk kümeler ve sebebini nasıl çözersiniz.
 
 Her lab aynı kalıbı izler:
 
-- **Kaynaklar** — gerçek dökümantasyona bağlantılar.
-- **Anlatım** — adım adım yönlendirme, komutlar kopyala-yapıştır çalışır.
-- 📋 **Görevler** — bunları kendiniz çözeceksiniz; cevap hemen altındaki
+- **Kaynaklar** - gerçek dökümantasyona bağlantılar.
+- **Anlatım** - adım adım yönlendirme, komutlar kopyala-yapıştır çalışır.
+- 📋 **Görevler** - bunları kendiniz çözeceksiniz; cevap hemen altındaki
   `Takıldınız mı?` bloğunda gizli.
-- **Lab** — anlatımı olmayan, daha zor bir alıştırma. `hints` yol gösterir,
+- **Lab** - anlatımı olmayan, daha zor bir alıştırma. `hints` yol gösterir,
   `solution` cevabı verir.
-- **Temizlik** — mutlaka çalıştırın; yoksa sonraki lab aynı portlar için
+- **Temizlik** - mutlaka çalıştırın; yoksa sonraki lab aynı portlar için
   kavga eder.
 
 > Henüz Türkçeye çevrilmemiş lablar listede _(EN)_ işaretiyle görünür ve
@@ -152,7 +152,7 @@ Lablar 2021-2025 arası bir kaynaktan modernize edildi. Mekanik düzeltmeler
 (compose v2, güncel imaj sürümleri, kırık bağlantılar) uygulandı; lablar
 henüz uçtan uca çalıştırılarak doğrulanmadı.
 
-Bozuk bir şey bulursanız issue açın — derste patlayan bir lab, hiç olmayan
+Bozuk bir şey bulursanız issue açın - derste patlayan bir lab, hiç olmayan
 lab'dan kötüdür.
 
 ## Emeği Geçenler
@@ -163,4 +163,4 @@ türetilmiştir; CC BY-SA 4.0 kapsamında kullanılmış ve yeniden dağıtılm�
 Ayrıntı: [ATTRIBUTION.md](ATTRIBUTION.md).
 
 Türkçe çeviri, modernizasyon ve lab altyapısı:
-[Mehmet Yasin Özkasapoğlu](https://github.com/yasinoz) — `sudo2go`.
+[Mehmet Yasin Özkasapoğlu](https://github.com/yasinoz) - `sudo2go`.
